@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عمر — منتج أنيميشن وفيديو | عالم الحكايات</title>
+<meta name="description" content="عمر الساقط: منتج رسوم متحركة وفيديو في القاهرة. بكتب وأخرج وأنتج عالم الحكايات، دراما مصرية متحركة، وبعمل أنيميشن عربي قصير للبراندات.">
+<meta name="theme-color" content="#0E0B09">
+<meta property="og:title" content="عمر — منتج أنيميشن وفيديو">
+<meta property="og:description" content="دراما مصرية متحركة على يوتيوب، وأنيميشن عربي قصير للبراندات في ٥ لـ ٧ أيام عمل.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://i.ytimg.com/vi/W_sV8XGky1o/maxresdefault.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230E0B09'/%3E%3Cpath d='M16 5c5 0 8 3.6 8 8v14h-3V13c0-3-2-5-5-5s-5 2-5 5v14H8V13c0-4.4 3-8 8-8z' fill='%23E7A63C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Kufi+Arabic:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0E0B09;
+    --ink-2:#15100D;
+    --ink-3:#1E1713;
+    --cream:#F5EADA;
+    --cream-dim:#D9C9B4;
+    --muted:#A6927C;
+    --amber:#E7A63C;
+    --ember:#C4502C;
+    --line:rgba(245,234,218,.14);
+    --serif:"Aref Ruqaa", "Noto Naskh Arabic", serif;
+    --display:"Noto Kufi Arabic", "IBM Plex Sans Arabic", system-ui, sans-serif;
+    --sans:"IBM Plex Sans Arabic", "Noto Sans Arabic", system-ui, sans-serif;
+    --pad:clamp(20px, 5vw, 72px);
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--ink);
+    color:var(--cream);
+    font-family:var(--sans);
+    font-size:17px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:
+      radial-gradient(900px 620px at 78% -10%, rgba(196,80,44,.20), transparent 62%),
+      radial-gradient(720px 520px at 6% 8%, rgba(231,166,60,.10), transparent 60%);
+  }
+  body::after{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.035;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  ::selection{background:var(--amber);color:#1A1207}
+  :focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+
+  /* ---------- top bar ---------- */
+  .top{
+    position:sticky;top:0;z-index:20;
+    display:flex;align-items:center;justify-content:space-between;gap:18px;
+    padding:14px var(--pad);
+    background:linear-gradient(to bottom, rgba(14,11,9,.94), rgba(14,11,9,.72) 70%, transparent);
+    backdrop-filter:blur(6px);
+  }
+  .mark{display:flex;align-items:baseline;gap:10px;font-size:12.5px;letter-spacing:.22em;font-weight:600}
+  .mark b{font-weight:600}
+  .mark span{color:var(--muted);letter-spacing:0;font-size:12.5px}
+  nav{display:flex;align-items:center;gap:clamp(10px,2vw,26px);font-size:14px}
+  nav a{color:var(--cream-dim);position:relative;padding:4px 0}
+  nav a:hover{color:var(--cream)}
+  nav a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:1px;background:var(--amber);transform:scaleX(0);transform-origin:var(--origin,left);transition:transform .3s ease}
+  html[dir=rtl] nav a::after{--origin:right}
+  nav a:hover::after{transform:scaleX(1)}
+  .lang{
+    font:inherit;font-size:12.5px;letter-spacing:.14em;color:var(--cream);
+    background:none;border:1px solid var(--line);border-radius:2px;
+    padding:5px 10px;cursor:pointer;transition:.25s;
+  }
+  .lang:hover{border-color:var(--amber);color:var(--amber)}
+
+  /* ---------- shell ---------- */
+  main{position:relative;z-index:2}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+
+  /* ---------- hero ---------- */
+  .hero{
+    max-width:var(--max);margin:0 auto;padding:clamp(26px,5vw,64px) var(--pad) clamp(40px,7vw,90px);
+    display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(28px,4vw,64px);align-items:center;
+  }
+  .eyebrow{
+    margin:0 0 18px;font-size:12.5px;letter-spacing:.18em;color:var(--amber);
+    display:flex;align-items:center;gap:10px;
+  }
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--amber);display:inline-block}
+  h1{
+    font-family:var(--display);
+    font-weight:700;
+    font-size:clamp(34px,4.9vw,60px);
+    line-height:1.34;
+    margin:0 0 20px;
+    letter-spacing:-.01em;
+    text-wrap:balance;
+  }
+  h1 em{font-style:normal;color:var(--amber)}
+  .lede{
+    margin:0 0 26px;max-width:38ch;color:var(--cream-dim);font-size:clamp(15.5px,1.35vw,18px);line-height:1.85;
+  }
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;
+    padding:12px 22px;border-radius:2px;font-size:15px;font-weight:500;
+    background:var(--amber);color:#1A1207;border:1px solid var(--amber);
+    transition:.25s ease;
+  }
+  .btn:hover{background:#f0b355;transform:translateY(-1px)}
+  .btn.ghost{background:transparent;color:var(--cream);border-color:var(--line)}
+  .btn.ghost:hover{border-color:var(--amber);color:var(--amber);background:transparent}
+  .stats{display:flex;gap:clamp(18px,3vw,34px);list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  .stats li{font-size:13px;color:var(--muted);line-height:1.5}
+  .stats b{display:block;font-family:var(--sans);font-size:22px;color:var(--cream);font-weight:600}
+
+  .hero-fig{margin:0}
+  .frame{
+    position:relative;border-radius:3px;overflow:hidden;
+    box-shadow:0 26px 60px -28px rgba(0,0,0,.95), 0 0 0 1px rgba(231,166,60,.22);
+    aspect-ratio:16/10;background:var(--ink-3);
+  }
+  .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+  .frame::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(to top, rgba(14,11,9,.55), transparent 46%),
+               radial-gradient(120% 90% at 50% 50%, transparent 55%, rgba(14,11,9,.45));
+  }
+  figcaption{
+    margin-top:12px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;
+  }
+  figcaption span:last-child{color:var(--amber);letter-spacing:.1em}
+
+  /* ---------- sections ---------- */
+  .section{padding:clamp(44px,6vw,88px) 0;border-top:1px solid var(--line);scroll-margin-top:64px}
+  .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:clamp(24px,3.4vw,44px);flex-wrap:wrap}
+  .num{font-size:12.5px;color:var(--amber);letter-spacing:.14em;font-variant-numeric:tabular-nums}
+  .sec-head h2{
+    font-family:var(--display);font-weight:700;font-size:clamp(22px,2.7vw,30px);margin:0;line-height:1.4;
+  }
+  .sec-head p{margin:0;color:var(--muted);font-size:14.5px;max-width:46ch}
+  .rule{flex:1;height:1px;background:var(--line);min-width:40px}
+
+  /* episodes */
+  .episodes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,28px)}
+  .ep{display:block;group:1}
+  .ep .shot{
+    position:relative;border-radius:3px;overflow:hidden;aspect-ratio:16/9;background:var(--ink-3);
+    box-shadow:0 0 0 1px rgba(245,234,218,.08);
+  }
+  .ep .shot img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+  .ep:hover .shot img{transform:scale(1.045)}
+  .ep .shot::after{
+    content:"";position:absolute;inset:0;background:linear-gradient(to top, rgba(14,11,9,.72), transparent 52%);
+    opacity:.9;transition:.4s;
+  }
+  .ep .play{
+    position:absolute;z-index:2;inset-block-end:12px;inset-inline-start:12px;
+    width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+    background:rgba(14,11,9,.66);border:1px solid rgba(245,234,218,.28);color:var(--cream);
+    backdrop-filter:blur(4px);transition:.3s;
+  }
+  .ep:hover .play{background:var(--amber);color:#1A1207;border-color:var(--amber)}
+  .ep .tag{
+    position:absolute;z-index:2;inset-block-start:12px;inset-inline-start:12px;
+    font-size:11.5px;letter-spacing:.1em;padding:4px 9px;border-radius:2px;
+    background:rgba(14,11,9,.62);border:1px solid rgba(245,234,218,.18);color:var(--cream);
+    backdrop-filter:blur(4px);
+  }
+  .ep h3{
+    font-size:17px;font-weight:600;margin:14px 0 6px;line-height:1.5;
+    display:flex;align-items:center;gap:8px;
+  }
+  .ep h3 .ep-name{font-family:var(--serif);font-size:21px;color:var(--amber);font-weight:700}
+  .ep p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.65}
+
+  /* shorts */
+  .sub-head{display:flex;align-items:baseline;gap:14px;margin:clamp(34px,4vw,56px) 0 18px}
+  .sub-head h3{font-size:15px;font-weight:600;margin:0;letter-spacing:.02em}
+  .sub-head a{font-size:13px;color:var(--amber);border-bottom:1px solid rgba(231,166,60,.4);padding-bottom:2px}
+  .sub-head .rule{flex:1;height:1px;background:var(--line)}
+  .shorts{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.8vw,20px)}
+  .short{position:relative;display:block;border-radius:3px;overflow:hidden;aspect-ratio:9/16;background:var(--ink-3);
+    box-shadow:0 0 0 1px rgba(245,234,218,.08)}
+  .short img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1), filter .5s}
+  .short::after{content:"";position:absolute;inset:0;background:linear-gradient(to top, rgba(14,11,9,.9) 4%, rgba(14,11,9,.15) 46%, transparent)}
+  .short:hover img{transform:scale(1.05);filter:brightness(1.08)}
+  .short span{
+    position:absolute;z-index:2;inset-inline:12px;bottom:12px;font-size:12.5px;line-height:1.5;color:var(--cream);
+    display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+  }
+
+  /* cards + products */
+  .duo{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(16px,2.2vw,28px);margin-top:clamp(34px,4vw,56px)}
+  .panel{
+    border:1px solid var(--line);border-radius:3px;padding:clamp(18px,2.4vw,30px);background:rgba(21,16,13,.62);
+    display:flex;flex-direction:column;gap:16px;
+  }
+  .panel h3{margin:0;font-size:17px;font-weight:600}
+  .panel p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.7}
+  .card-art{
+    position:relative;aspect-ratio:16/7;border-radius:2px;overflow:hidden;
+    background:radial-gradient(120% 130% at 50% 110%, #2A1D14, #100C09 70%);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+    border:1px solid rgba(231,166,60,.18);
+  }
+  .card-art .arch{
+    position:absolute;inset-block:8% 0;width:34%;left:50%;transform:translateX(-50%);
+    border:1px solid rgba(231,166,60,.34);border-bottom:0;border-radius:50% 50% 0 0/62% 62% 0 0;
+  }
+  .card-art .t{font-family:var(--serif);font-size:clamp(22px,3vw,34px);color:var(--cream);line-height:1;z-index:1}
+  .card-art .l{font-size:11.5px;letter-spacing:.28em;color:var(--amber);z-index:1}
+  .card-art .s{position:absolute;bottom:10px;font-size:10.5px;letter-spacing:.3em;color:rgba(245,234,218,.45)}
+  .products{display:flex;flex-direction:column;gap:0;justify-content:center}
+  .prod{
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:16px 0;border-bottom:1px solid var(--line);
+  }
+  .prod:first-child{padding-top:0}
+  .prod:last-child{border-bottom:0;padding-bottom:0}
+  .prod b{display:block;font-size:15.5px;font-weight:600;margin-bottom:3px}
+  .prod small{color:var(--muted);font-size:13.5px}
+  .prod .arw{color:var(--amber);font-size:18px;flex:none;transition:transform .3s}
+  .prod:hover .arw{transform:translateX(-4px)}
+  html[dir=ltr] .prod:hover .arw{transform:translateX(4px)}
+
+  /* services */
+  .rates{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,24px)}
+  .rate{border:1px solid var(--line);border-radius:3px;padding:clamp(18px,2.2vw,26px);background:rgba(21,16,13,.5)}
+  .rate .k{font-size:13px;color:var(--muted);letter-spacing:.06em;margin-bottom:10px}
+  .rate .v{font-size:clamp(22px,2.4vw,28px);font-weight:600;line-height:1.2}
+  .rate .v small{font-size:14px;font-weight:400;color:var(--cream-dim);margin-inline-start:6px}
+  .rate.hl{background:linear-gradient(160deg, rgba(196,80,44,.18), rgba(21,16,13,.5) 60%);border-color:rgba(231,166,60,.34)}
+  .fine{margin:16px 0 0;color:var(--muted);font-size:13.5px;line-height:1.7;max-width:62ch}
+
+  /* about */
+  .about{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(24px,4vw,56px)}
+  .about p{margin:0 0 16px;font-size:16px;line-height:1.85;color:var(--cream-dim)}
+  .about p:last-child{margin-bottom:0}
+  .about p strong{color:var(--cream);font-weight:600}
+  .facts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .facts li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;font-size:13.5px}
+  .facts span:first-child{color:var(--muted)}
+  .facts span:last-child{color:var(--cream);text-align:end}
+
+  /* contact */
+  .contact{
+    padding:clamp(52px,8vw,110px) 0 clamp(36px,5vw,64px);border-top:1px solid var(--line);
+    text-align:center;
+  }
+  .contact h2{font-family:var(--display);font-weight:700;font-size:clamp(26px,3.6vw,42px);margin:0 0 14px;line-height:1.4}
+  .contact p{color:var(--muted);margin:0 0 28px;font-size:15.5px}
+  .mail{
+    display:inline-block;font-size:clamp(17px,2.4vw,26px);font-weight:500;color:var(--cream);
+    border-bottom:1px solid var(--amber);padding-bottom:4px;direction:ltr;unicode-bidi:embed;
+  }
+  .mail:hover{color:var(--amber)}
+  .contact .links{margin-top:26px;display:flex;gap:22px;justify-content:center;flex-wrap:wrap;font-size:14px}
+  .contact .links a{color:var(--cream-dim);border-bottom:1px solid var(--line);padding-bottom:2px}
+  .contact .links a:hover{color:var(--amber);border-color:var(--amber)}
+
+  footer{
+    border-top:1px solid var(--line);padding:20px var(--pad);display:flex;justify-content:space-between;
+    gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);position:relative;z-index:2;
+  }
+
+  /* lang visibility */
+  html[data-lang=ar] .en-only{display:none !important}
+  html[data-lang=en] .ar-only{display:none !important}
+  html[data-lang=en] h1,html[data-lang=en] .sec-head h2,html[data-lang=en] .contact h2{font-family:var(--sans);font-weight:600;letter-spacing:-.02em;line-height:1.1}
+  html[data-lang=en] .ep h3 .ep-name{font-family:var(--sans);font-weight:600;font-size:17px}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:900px){
+    .hero{grid-template-columns:1fr;gap:30px}
+    .hero-fig{order:-1}
+    .episodes{grid-template-columns:1fr;gap:26px}
+    .shorts{grid-template-columns:repeat(2,1fr)}
+    .duo{grid-template-columns:1fr}
+    .rates{grid-template-columns:1fr}
+    .about{grid-template-columns:1fr}
+    .lede{max-width:none}
+  }
+  @media (max-width:640px){
+    body{font-size:16px}
+    .top{padding:12px 18px;gap:10px}
+    .mark span{display:none}
+    nav{gap:12px;font-size:13px}
+    nav a[href="#about"]{display:none}
+    .hero{padding-top:18px}
+    h1{line-height:1.3}
+    .stats{gap:16px}
+    .stats b{font-size:19px}
+    .frame{aspect-ratio:4/3}
+    .card-art{aspect-ratio:16/9}
+    figcaption{font-size:11.5px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="mark" href="#top"><b>OMAR ALSAKET</b><span class="ar-only">منتج أنيميشن</span><span class="en-only">Animation producer</span></a>
+  <nav>
+    <a href="#work" data-ar="الشغل" data-en="Work">الشغل</a>
+    <a href="#services" data-ar="الأسعار" data-en="Rates">الأسعار</a>
+    <a href="#about" data-ar="عني" data-en="About">عني</a>
+    <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+    <button class="lang" id="lang" type="button" aria-label="تبديل اللغة / switch language">EN</button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow" data-ar="القاهرة · رسوم متحركة وفيديو" data-en="Cairo · Animation &amp; video">القاهرة · رسوم متحركة وفيديو</p>
+      <h1 data-ar="بحوّل الحكاية لفيلم أنيميشن." data-en="I turn a story into an animated film.">بحوّل الحكاية لفيلم أنيميشن.</h1>
+      <p class="lede" data-ar="منتج رسوم متحركة وفيديو. بكتب وأخرج وأنتج «عالم الحكايات»، دراما مصرية متحركة على يوتيوب — وبعمل أنيميشن عربي قصير للبراندات، من ٣٠ ثانية لدقيقة، في ٥ لـ ٧ أيام عمل من اعتماد السكريبت." data-en="Animation and video producer. I write, direct and produce Alam El Hekayat, an Egyptian animated drama series on YouTube, and I make short Arabic animation for brands: 30 seconds to a minute, 5 to 7 working days from script approval.">منتج رسوم متحركة وفيديو. بكتب وأخرج وأنتج «عالم الحكايات»، دراما مصرية متحركة على يوتيوب — وبعمل أنيميشن عربي قصير للبراندات، من ٣٠ ثانية لدقيقة، في ٥ لـ ٧ أيام عمل من اعتماد السكريبت.</p>
+      <div class="actions">
+        <a class="btn" href="#work" data-ar="شوف الشغل" data-en="See the work">شوف الشغل</a>
+        <a class="btn ghost" href="mailto:3omar19999@gmail.com" data-ar="اطلب أنيميشن" data-en="Start a project">اطلب أنيميشن</a>
+      </div>
+      <ul class="stats">
+        <li><b data-ar="٣" data-en="3">٣</b><span data-ar="حلقات منشورة" data-en="episodes published">حلقات منشورة</span></li>
+        <li><b data-ar="٧" data-en="7">٧</b><span data-ar="شورتس" data-en="shorts">شورتس</span></li>
+        <li><b data-ar="٥–٧" data-en="5–7">٥–٧</b><span data-ar="أيام عمل للبراند" data-en="days per brand film">أيام عمل للبراند</span></li>
+      </ul>
+    </div>
+    <figure class="hero-fig">
+      <div class="frame">
+        <img src="https://i.ytimg.com/vi/W_sV8XGky1o/maxresdefault.jpg" width="1280" height="720" alt="مشهد من حلقة المعدية — رجل واقف على النهر بالليل" fetchpriority="high" decoding="async">
+      </div>
+      <figcaption>
+        <span data-ar="من حلقة «المعدية» — عالم الحكايات" data-en="From «The Ferry» — Alam El Hekayat">من حلقة «المعدية» — عالم الحكايات</span>
+        <span dir="ltr">01 / 03</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="num">٠١</span>
+        <h2 data-ar="الشغل" data-en="Work">الشغل</h2>
+        <span class="rule"></span>
+        <p data-ar="حلقات كاملة، وشورتس، وكروت بتتولّد بكود — كله مكتوب ومُنتَج عندي." data-en="Full episodes, shorts, and title cards generated in code — all written and produced in house.">حلقات كاملة، وشورتس، وكروت بتتولّد بكود — كله مكتوب ومُنتَج عندي.</p>
+      </header>
+
+      <div class="episodes">
+        <a class="ep" href="https://www.youtube.com/watch?v=66AmijwYdVc" target="_blank" rel="noopener">
+          <div class="shot">
+            <span class="tag" data-ar="حلقة كاملة" data-en="Full episode">حلقة كاملة</span>
+            <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+            <img src="https://i.ytimg.com/vi/66AmijwYdVc/maxresdefault.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="العقد — رجل ماسك سوار دهب">
+          </div>
+          <h3><span class="ep-name" data-ar="العقد" data-en="The Contract">العقد</span></h3>
+          <p data-ar="مضى على ورقة وهو عنده ١٢ سنة، وبعد سنين لقى نفسه متهم فيها." data-en="He signed a paper at twelve. Years later he is the one accused.">مضى على ورقة وهو عنده ١٢ سنة، وبعد سنين لقى نفسه متهم فيها.</p>
+        </a>
+        <a class="ep" href="https://www.youtube.com/watch?v=rnEkuX1eK1U" target="_blank" rel="noopener">
+          <div class="shot">
+            <span class="tag" data-ar="حلقة كاملة" data-en="Full episode">حلقة كاملة</span>
+            <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+            <img src="https://i.ytimg.com/vi/rnEkuX1eK1U/maxresdefault.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="المفتاح — رجل عجوز ماسك مفتاح حديد كبير">
+          </div>
+          <h3><span class="ep-name" data-ar="المفتاح" data-en="The Key">المفتاح</span></h3>
+          <p data-ar="قص المفتاح بإيده... وبعدين طردوه بيه." data-en="He cut the key himself. Then they used it to throw him out.">قص المفتاح بإيده... وبعدين طردوه بيه.</p>
+        </a>
+        <a class="ep" href="https://www.youtube.com/watch?v=W_sV8XGky1o" target="_blank" rel="noopener">
+          <div class="shot">
+            <span class="tag" data-ar="حلقة كاملة" data-en="Full episode">حلقة كاملة</span>
+            <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+            <img src="https://i.ytimg.com/vi/W_sV8XGky1o/maxresdefault.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="المعدية — رجل على النهر بالليل">
+          </div>
+          <h3><span class="ep-name" data-ar="المعدية" data-en="The Ferry">المعدية</span></h3>
+          <p data-ar="عدّى بيه النهر... وفي النص سأله: بنتي فين؟" data-en="He ferried him across. Halfway over he asked: where is my daughter?">عدّى بيه النهر... وفي النص سأله: بنتي فين؟</p>
+        </a>
+      </div>
+
+      <div class="sub-head">
+        <h3 data-ar="شورتس" data-en="Shorts">شورتس</h3>
+        <span class="rule"></span>
+        <a href="https://www.youtube.com/@hikayat3alam/shorts" target="_blank" rel="noopener" data-ar="كل الشورتس ↗" data-en="All shorts ↗">كل الشورتس ↗</a>
+      </div>
+      <div class="shorts">
+        <a class="short" href="https://www.youtube.com/watch?v=6DHxZv-Ws0c" target="_blank" rel="noopener">
+          <img src="https://i.ytimg.com/vi/6DHxZv-Ws0c/oar2.jpg" width="1080" height="1920" loading="lazy" decoding="async" alt="شورت — العقد">
+          <span data-ar="أنا شاهد؟ أنا صبي هنا... والورق طلع باسمي" data-en="A witness? I was the errand boy. The paper had my name.">أنا شاهد؟ أنا صبي هنا... والورق طلع باسمي</span>
+        </a>
+        <a class="short" href="https://www.youtube.com/watch?v=BeSNSU1n6WM" target="_blank" rel="noopener">
+          <img src="https://i.ytimg.com/vi/BeSNSU1n6WM/oar2.jpg" width="1080" height="1920" loading="lazy" decoding="async" alt="شورت — الميزان">
+          <span data-ar="كان بيدفع زيادة كل مرة... لحد ما بنته لقت السبب" data-en="He overpaid every time, until his daughter found why.">كان بيدفع زيادة كل مرة... لحد ما بنته لقت السبب</span>
+        </a>
+        <a class="short" href="https://www.youtube.com/watch?v=k1jigT_2_4A" target="_blank" rel="noopener">
+          <img src="https://i.ytimg.com/vi/k1jigT_2_4A/oar2.jpg" width="1080" height="1920" loading="lazy" decoding="async" alt="شورت — الميزان">
+          <span data-ar="حاجة صغيرة كانت مخبأة تحت الميزان... وهي اللي هتقلب السوق" data-en="Something small hidden under the scale — and it turns the market over.">حاجة صغيرة كانت مخبأة تحت الميزان... وهي اللي هتقلب السوق</span>
+        </a>
+        <a class="short" href="https://www.youtube.com/watch?v=-fFwLTpddDY" target="_blank" rel="noopener">
+          <img src="https://i.ytimg.com/vi/-fFwLTpddDY/oar2.jpg" width="1080" height="1920" loading="lazy" decoding="async" alt="شورت — المفتاح">
+          <span data-ar="قالهم هنطلع... بس كلكم هتطلعوا" data-en="He told them we are going up. All of you are going up.">قالهم هنطلع... بس كلكم هتطلعوا</span>
+        </a>
+      </div>
+
+      <div class="duo">
+        <article class="panel">
+          <div class="card-art" aria-hidden="true">
+            <span class="arch"></span>
+            <span class="t" data-ar="المعدية" data-en="The Ferry">المعدية</span>
+            <span class="l" data-ar="عالم الحكايات" data-en="ALAM EL HEKAYAT">عالم الحكايات</span>
+            <span class="s">05s</span>
+          </div>
+          <h3 data-ar="كارت الافتتاح وكارت الختام" data-en="Opener and closer cards">كارت الافتتاح وكارت الختام</h3>
+          <p data-ar="٥ ثواني في أول كل فيديو و٣ في آخره، بيتولّدوا بأمر واحد من عنوان الحلقة: الخط، النص، الحركة، والمزيكا. مش قالب جاهز — كود بيطلع الفيديو على ١٩٢٠×١٠٨٠ و٦٠ فريم." data-en="Five seconds at the head of every video and three at the tail, generated from one command given the episode title: type, layout, motion and sound. Not a template — code that renders 1920×1080 at 60fps.">٥ ثواني في أول كل فيديو و٣ في آخره، بيتولّدوا بأمر واحد من عنوان الحلقة: الخط، النص، الحركة، والمزيكا. مش قالب جاهز — كود بيطلع الفيديو على ١٩٢٠×١٠٨٠ و٦٠ فريم.</p>
+        </article>
+        <div class="panel products">
+          <h3 data-ar="أدوات عملتها لنفسي" data-en="Tools I built for myself">أدوات عملتها لنفسي</h3>
+          <a class="prod" href="https://omaralsaket.github.io/epl-widget/" target="_blank" rel="noopener">
+            <span>
+              <b data-ar="ودجت الدوري المصري" data-en="Egyptian Premier League widget">ودجت الدوري المصري</b>
+              <small data-ar="جدول وماتشات الدوري في صفحة واحدة، بتتحدّث لوحدها." data-en="The league table and fixtures in one page, updating itself.">جدول وماتشات الدوري في صفحة واحدة، بتتحدّث لوحدها.</small>
+            </span>
+            <span class="arw">↖</span>
+          </a>
+          <a class="prod" href="https://omaralsaket.github.io/models-room/" target="_blank" rel="noopener">
+            <span>
+              <b data-ar="غرفة النماذج" data-en="Models room">غرفة النماذج</b>
+              <small data-ar="رسالة واحدة، وكل النماذج ترد في نفس الغرفة — من غير سيرفر." data-en="One message, every model answers in the same room — no server.">رسالة واحدة، وكل النماذج ترد في نفس الغرفة — من غير سيرفر.</small>
+            </span>
+            <span class="arw">↖</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="num">٠٢</span>
+        <h2 data-ar="أنيميشن للبراندات" data-en="Animation for brands">أنيميشن للبراندات</h2>
+        <span class="rule"></span>
+        <p data-ar="فيديو عربي متحرك، من الفكرة للفيلم النهائي، بالسعر من الأول." data-en="Animated Arabic video, from idea to final cut, priced up front.">فيديو عربي متحرك، من الفكرة للفيلم النهائي، بالسعر من الأول.</p>
+      </header>
+      <div class="rates">
+        <div class="rate">
+          <div class="k" data-ar="٣٠ ثانية" data-en="30 seconds">٣٠ ثانية</div>
+          <div class="v">٣٬٢٠٠ <small data-ar="جنيه" data-en="EGP">جنيه</small></div>
+        </div>
+        <div class="rate hl">
+          <div class="k" data-ar="دقيقة كاملة" data-en="One full minute">دقيقة كاملة</div>
+          <div class="v">٦٬٥٠٠ <small data-ar="جنيه" data-en="EGP">جنيه</small></div>
+        </div>
+        <div class="rate">
+          <div class="k" data-ar="مدة التسليم" data-en="Delivery">مدة التسليم</div>
+          <div class="v">٥–٧ <small data-ar="أيام عمل" data-en="working days">أيام عمل</small></div>
+        </div>
+      </div>
+      <p class="fine" data-ar="المدة بتتحسب من يوم اعتماد السكريبت. الأسعار بالجنيه المصري، والسكريبت بيتكتب ويتعتمد قبل ما التصوير يبدأ — عشان اللي تتفرج عليه هو اللي اتفقنا عليه." data-en="The clock starts the day the script is approved. Prices in EGP. The script is written and signed off before production starts, so what you watch is what we agreed on.">المدة بتتحسب من يوم اعتماد السكريبت. الأسعار بالجنيه المصري، والسكريبت بيتكتب ويتعتمد قبل ما التصوير يبدأ — عشان اللي تتفرج عليه هو اللي اتفقنا عليه.</p>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="num">٠٣</span>
+        <h2 data-ar="عني" data-en="About">عني</h2>
+        <span class="rule"></span>
+      </header>
+      <div class="about">
+        <div>
+          <p data-ar="أنا عمر. درست تسويق، وبعمل أنيميشن. الحاجتين مش منفصلين عندي: البراند مش بيدفع عشان صورة حلوة، بيدفع عشان الناس تفضل تتفرج للآخر وتفتكر اسمه بعدين." data-en="I am Omar. I studied marketing, and I make animation. The two are not separate jobs for me: a brand does not pay for a pretty frame, it pays for people to keep watching to the end and remember the name after.">أنا عمر. درست تسويق، وبعمل أنيميشن. الحاجتين مش منفصلين عندي: البراند مش بيدفع عشان صورة حلوة، بيدفع عشان الناس تفضل تتفرج للآخر وتفتكر اسمه بعدين.</p>
+          <p data-ar="«عالم الحكايات» بدأت بحلقة واحدة. دلوقتي فيه ٣ حلقات و٧ شورتس منشورين، ورا كل واحدة منهم شغل كامل: سكريبت، فويس أوفر، شوتس مرسومة، مونتاج، كروت ومزيكا. وبنيت بنفسي الخط اللي بيحوّل السكريبت لفيلم خلصان — عشان أقدر أسلم براند في أيام مش شهور." data-en="«عالم الحكايات» started with one episode. There are three published episodes and seven shorts now, and every one of them carries the full chain: script, voice-over, shots, edit, cards, score. I built the pipeline that turns a script into a finished film myself, which is why a brand film ships in days, not months.">«عالم الحكايات» بدأت بحلقة واحدة. دلوقتي فيه ٣ حلقات و٧ شورتس منشورين، ورا كل واحدة منهم شغل كامل: سكريبت، فويس أوفر، شوتس مرسومة، مونتاج، كروت ومزيكا. وبنيت بنفسي الخط اللي بيحوّل السكريبت لفيلم خلصان — عشان أقدر أسلم براند في أيام مش شهور.</p>
+        </div>
+        <ul class="facts">
+          <li><span data-ar="الدراسة" data-en="Education">الدراسة</span><span data-ar="بكالوريوس تسويق" data-en="BA, Marketing">بكالوريوس تسويق</span></li>
+          <li><span data-ar="المكان" data-en="Based in">المكان</span><span data-ar="القاهرة، مصر" data-en="Cairo, Egypt">القاهرة، مصر</span></li>
+          <li><span data-ar="القناة" data-en="Channel">القناة</span><span dir="ltr">@hikayat3alam</span></li>
+          <li><span data-ar="اللغات" data-en="Languages">اللغات</span><span data-ar="عربي · إنجليزي" data-en="Arabic · English">عربي · إنجليزي</span></li>
+          <li><span data-ar="التسليم" data-en="Delivery">التسليم</span><span data-ar="٥–٧ أيام عمل" data-en="5–7 working days">٥–٧ أيام عمل</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2 data-ar="عندك حكاية محتاجة تتحرك؟" data-en="Got a story that needs to move?">عندك حكاية محتاجة تتحرك؟</h2>
+      <p data-ar="ابعت السكريبت أو الفكرة، وهرد عليك بمدة وسعر في نفس اليوم." data-en="Send the script or the idea. You get a timeline and a price back the same day.">ابعت السكريبت أو الفكرة، وهرد عليك بمدة وسعر في نفس اليوم.</p>
+      <a class="mail" href="mailto:3omar19999@gmail.com">3omar19999@gmail.com</a>
+      <div class="links">
+        <a href="https://www.youtube.com/@hikayat3alam" target="_blank" rel="noopener" data-ar="القناة على يوتيوب ↗" data-en="YouTube channel ↗">القناة على يوتيوب ↗</a>
+        <a href="https://github.com/omaralsaket" target="_blank" rel="noopener" data-ar="جيت هاب ↗" data-en="GitHub ↗">جيت هاب ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span data-ar="© ٢٠٢٦ عمر — عالم الحكايات" data-en="© 2026 Omar — Alam El Hekayat">© ٢٠٢٦ عمر — عالم الحكايات</span>
+  <span data-ar="القاهرة، مصر" data-en="Cairo, Egypt">القاهرة، مصر</span>
+</footer>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var btn = document.getElementById('lang');
+  var title = {
+    ar: 'عمر — منتج أنيميشن وفيديو | عالم الحكايات',
+    en: 'Omar — Animation & Video Producer | Alam El Hekayat'
+  };
+  function apply(lang){
+    root.setAttribute('data-lang', lang);
+    root.setAttribute('lang', lang);
+    root.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    document.querySelectorAll('[data-ar][data-en]').forEach(function(el){
+      el.textContent = el.getAttribute('data-' + lang);
+    });
+    btn.textContent = lang === 'ar' ? 'EN' : 'ع';
+    btn.setAttribute('aria-label', lang === 'ar' ? 'Switch to English' : 'التبديل للعربية');
+    document.title = title[lang];
+    try { localStorage.setItem('lang', lang); } catch(e){}
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch(e){}
+  if (saved === 'en') apply('en');
+  btn.addEventListener('click', function(){
+    apply(root.getAttribute('data-lang') === 'ar' ? 'en' : 'ar');
+  });
+})();
+</script>
+</body>
+</html>
